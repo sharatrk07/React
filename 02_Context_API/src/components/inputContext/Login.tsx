@@ -1,5 +1,5 @@
 import { useState, useContext } from 'react'
-import UserContext from "./context/UserContext.js";
+import UserContext from "./context/UserContext";
 
 function Login() {
   const [username, setUsername] = useState("");
@@ -8,7 +8,7 @@ function Login() {
   const { setUser } = useContext(UserContext)
 
   // sending the data to the userContext store, using useContext() hook
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (e: React.MouseEvent<HTMLButtonElement>) => {
     e.preventDefault();
     setUser({ username, password });
   };

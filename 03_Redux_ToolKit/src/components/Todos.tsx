@@ -1,15 +1,16 @@
 import { useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
-import { deleteTodo, updateTodo } from "../todoSlice.js";
+import { deleteTodo, updateTodo, type Todo } from "../todoSlice";
+import type { RootState } from "../app/store";
 
 function Todos() {
-  const todos = useSelector((state) => state.todos);
+  const todos = useSelector((state: RootState) => state.todos);
   const dispatch = useDispatch();
   const [editingId, setEditingId] = useState<string | null>(null);
   const [editText, setEditText] = useState<string>("");
 
   // Function to handle edit mode activation
-  const handleEdit = (todo) => {
+  const handleEdit = (todo: Todo) => {
     setEditingId(todo.id);
     setEditText(todo.text);
   };

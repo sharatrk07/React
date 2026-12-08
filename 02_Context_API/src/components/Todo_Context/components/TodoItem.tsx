@@ -1,11 +1,5 @@
 import { useState } from "react";
-import { useTodo } from '../Todo_Context.js'
-
-type Todo = {
-  id: number;
-  text: string;
-  completed: boolean;
-};
+import { useTodo, type Todo } from '../Todo_Context'
 
 interface TodoItemProps {
   todo: Todo;

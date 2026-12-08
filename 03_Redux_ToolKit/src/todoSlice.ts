@@ -1,26 +1,35 @@
-import { createSlice, nanoid } from "@reduxjs/toolkit";
+import { createSlice, nanoid, type PayloadAction } from "@reduxjs/toolkit";
 
-const initialState = {
-  todos: [{ id: 1, text: "Hello" }],
+export type Todo = {
+  id: string;
+  text: string;
+};
+
+type TodoState = {
+  todos: Todo[];
+};
+
+const initialState: TodoState = {
+  todos: [{ id: "1", text: "Hello" }],
 };
 
 export const todoSlice = createSlice({
   name: "todo",
   initialState,
   reducers: {
-    addTodo: (state, action) => {
-      const todo = {
+    addTodo: (state, action: PayloadAction<string>) => {
+      const todo: Todo = {
         id: nanoid(),
         text: action.payload,
       };
       state.todos.push(todo);
     },
 
-    deleteTodo: (state, action) => {
+    deleteTodo: (state, action: PayloadAction<string>) => {
       state.todos = state.todos.filter((todo) => todo.id !== action.payload);
     },
 
-    updateTodo: (state, action) => {
+    updateTodo: (state, action: PayloadAction<Todo>) => {
       state.todos = state.todos.map((todo) =>
         todo.id === action.payload.id
           ? { ...todo, text: action.payload.text }

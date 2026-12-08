@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useDispatch } from 'react-redux';
 // import {addTodo} from '../features/todo/todoSlice' 
-import { addTodo } from '../todoSlice.js';
+import { addTodo } from '../todoSlice';
 
 // AddTodo: Helps to send the data to the store using useDispatch()
 

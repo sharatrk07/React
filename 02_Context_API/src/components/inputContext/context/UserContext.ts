@@ -1,6 +1,16 @@
-import React from "react";
+import { createContext, type Dispatch, type SetStateAction } from "react";
 
-const UserContext = React.createContext();
+export type User = {
+  username: string;
+  password: string;
+};
+
+export type UserContextValue = {
+  user: User | null;
+  setUser: Dispatch<SetStateAction<User | null>>;
+};
+
+const UserContext = createContext<UserContextValue>({ user: null, setUser: () => {} });
 
 export default UserContext;
 

@@ -1,42 +1,28 @@
 import "./Index.css";
-import { TodoProvider } from "./components/Todo_Context/Todo_Context.js";
+import { TodoProvider, type Todo, type TodoContextValue } from "./components/Todo_Context/Todo_Context";
 import TodoForm from "./components/Todo_Context/components/TodoForm";
 import TodoItem from "./components/Todo_Context/components/TodoItem";
 import { useEffect, useState } from "react";
-
-type Todo = {
-  id: number;
-  text: string;
-  completed: boolean;
-};
-
-interface todoDetails {
-  todos: Todo[];
-  addTodo: (todo: Omit<Todo, "id">) => void;
-  updateTodo: (id: number, todo: Todo) => void;
-  deleteTodo: (id: number) => void;
-  toggleTodo: (id: number) => void;
-}
 
 function App() {
   // todos: It contains the list of all todos
   const [todos, setTodos] = useState<Todo[]>([]);
 
-  const addTodo: todoDetails["addTodo"] = (todo) => {
+  const addTodo: TodoContextValue["addTodo"] = (todo) => {
     setTodos((prev) => [{ id: Date.now(), ...todo }, ...prev]);
   };
 
-  const updateTodo: todoDetails["updateTodo"] = (id, todo) => {
+  const updateTodo: TodoContextValue["updateTodo"] = (id, todo) => {
     setTodos((prev) =>
       prev.map((prevTodo) => (prevTodo.id === id ? todo : prevTodo))
     );
   };
 
-  const deleteTodo: todoDetails["deleteTodo"] = (id) => {
+  const deleteTodo: TodoContextValue["deleteTodo"] = (id) => {
     setTodos((prev) => prev.filter((prevTodo) => prevTodo.id !== id));
   };
 
-  const toggleTodo: todoDetails["toggleTodo"] = (id) => {
+  const toggleTodo: TodoContextValue["toggleTodo"] = (id) => {
     setTodos((prev) =>
       prev.map((prevTodo) =>
         prevTodo.id === id

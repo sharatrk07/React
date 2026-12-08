@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from "react";
 // import { useTodo } from "../Todo_Context/Todo_Context";
 
-import { useTodo } from '../Todo_Context.js'
+import { useTodo } from '../Todo_Context'
 
 function TodoForm() {
   const [text, setText] = useState("");

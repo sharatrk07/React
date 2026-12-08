@@ -1,13 +1,8 @@
 import { useContext } from 'react'
-import UserContext from './context/UserContext.js'
-
-type UserType = {
-  username: string;
-  // password: string;
-};
+import UserContext from './context/UserContext'
 
 function Profile() {
-  const { user }: { user: UserType } =  useContext(UserContext)
+  const { user } = useContext(UserContext)
   if(!user) return <div>Please login</div>
 
   return (
