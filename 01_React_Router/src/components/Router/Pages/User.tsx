@@ -2,7 +2,7 @@
 
 import React from "react";
 import { useParams, Link } from "react-router-dom";
-import { FaUser, FaEnvelope, FaPhone, FaMapMarkerAlt } from "react-icons/fa";
+import { FaUser, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 
 const User: React.FC = () => {
   const { userid } = useParams<{ userid: string }>();
@@ -30,10 +30,6 @@ const User: React.FC = () => {
         <p>
           <FaEnvelope style={{ marginRight: "8px", color: "#007bff" }} />{" "}
           sharatrk07@gmail.com
-        </p>
-        <p>
-          <FaPhone style={{ marginRight: "8px", color: "#007bff" }} /> +91 97400
-          65770
         </p>
         <p>
           <FaMapMarkerAlt style={{ marginRight: "8px", color: "#007bff" }} />{" "}

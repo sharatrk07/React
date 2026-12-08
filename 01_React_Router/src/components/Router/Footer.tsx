@@ -4,12 +4,10 @@ import { Link } from "react-router-dom";
 import {
   FaTwitter,
   FaGithub,
-  FaPhone,
   FaEnvelope,
   FaMapMarkerAlt,
   FaInstagram,
   FaFacebook,
-  FaWhatsapp,
   FaExternalLinkAlt,
 } from "react-icons/fa";
 import { MdSportsCricket } from "react-icons/md";
@@ -74,20 +72,8 @@ const Footer: React.FC = () => (
           <ul className="list-unstyled">
             <li className="mb-3 d-flex align-items-center">
               <FaEnvelope className="me-2 text-warning" />
-              <a href="mailto:sharatrk59@gmail.com" className="text-decoration-none text-white">
-                sharatrk59@gmail.com
-              </a>
-            </li>
-            <li className="mb-3 d-flex align-items-center">
-              <FaPhone className="me-2 text-warning" />
-              <a href="tel:+919740065770" className="text-decoration-none text-white">
-                +91 97400 65770
-              </a>
-            </li>
-            <li className="mb-3 d-flex align-items-center">
-              <FaWhatsapp className="me-2 text-warning" />
-              <a href="https://wa.me/919740065770" className="text-decoration-none text-white">
-                WhatsApp Support
+              <a href="mailto:sharatrk07@gmail.com" className="text-decoration-none text-white">
+                sharatrk07@gmail.com
               </a>
             </li>
           </ul>

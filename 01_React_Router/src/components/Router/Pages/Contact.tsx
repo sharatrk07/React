@@ -2,10 +2,8 @@
 import React, { useState } from "react";
 import {
   FaEnvelope,
-  FaPhone,
   FaMapMarkerAlt,
   FaClock,
-  FaWhatsapp,
   FaPaperPlane,
   FaTwitter,
   FaInstagram,
@@ -79,22 +77,8 @@ const Contact: React.FC = () => {
                     </div>
                     <div className="flex-grow-1 ms-3">
                       <h5 className="fw-bold">Email Us</h5>
-                      <a href="mailto:sharatrk59@gmail.com" className="text-decoration-none text-primary">
-                        sharatrk59@gmail.com
-                      </a>
-                    </div>
-                  </div>
-                  
-                  <div className="d-flex mb-4">
-                    <div className="flex-shrink-0">
-                      <div className="contact-icon bg-primary text-white rounded-circle">
-                        <FaPhone />
-                      </div>
-                    </div>
-                    <div className="flex-grow-1 ms-3">
-                      <h5 className="fw-bold">Call Us</h5>
-                      <a href="tel:+919740065770" className="text-decoration-none text-primary">
-                        +91 97400 65770
+                      <a href="mailto:sharatrk07@gmail.com" className="text-decoration-none text-primary">
+                        sharatrk07@gmail.com
                       </a>
                     </div>
                   </div>
@@ -117,9 +101,6 @@ const Contact: React.FC = () => {
                     <div className="d-flex gap-3">
                       <a href="https://twitter.com/sharatrk07" className="social-link bg-info text-white" target="_blank" rel="noopener noreferrer">
                         <FaTwitter />
-                      </a>
-                      <a href="https://wa.me/919740065770" className="social-link bg-success text-white" target="_blank" rel="noopener noreferrer">
-                        <FaWhatsapp />
                       </a>
                       <a href="https://instagram.com/" className="social-link bg-danger text-white" target="_blank" rel="noopener noreferrer">
                         <FaInstagram />
