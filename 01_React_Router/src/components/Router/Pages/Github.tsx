@@ -5,7 +5,7 @@ import {
   FaUserFriends,
   FaBook,
   FaCalendarAlt,
-  FaYoutube,
+  FaGlobe,
   FaMapMarkerAlt
 } from "react-icons/fa";
 
@@ -185,7 +185,7 @@ const Github: React.FC = () => {
       }}>
         {data.blog && (
           <a
-            href={data.blog.includes("youtube.com") ? data.blog : `https://www.youtube.com/c/HiteshChoudharydotcom`}
+            href={data.blog.startsWith("http") ? data.blog : `https://${data.blog}`}
             target="_blank"
             rel="noopener noreferrer"
             style={{
@@ -194,7 +194,7 @@ const Github: React.FC = () => {
               justifyContent: "center",
               gap: "8px",
               padding: "0.75rem 1.5rem",
-              backgroundColor: "#FF0000",
+              backgroundColor: "#0d6efd",
               color: "white",
               borderRadius: "6px",
               textDecoration: "none",
@@ -203,17 +203,17 @@ const Github: React.FC = () => {
               boxShadow: "0 2px 5px rgba(0,0,0,0.1)"
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.backgroundColor = "#cc0000";
+              e.currentTarget.style.backgroundColor = "#0b5ed7";
               e.currentTarget.style.transform = "translateY(-2px)";
               e.currentTarget.style.boxShadow = "0 4px 8px rgba(0,0,0,0.15)";
             }}
             onMouseLeave={(e) => {
-              e.currentTarget.style.backgroundColor = "#FF0000";
+              e.currentTarget.style.backgroundColor = "#0d6efd";
               e.currentTarget.style.transform = "translateY(0)";
               e.currentTarget.style.boxShadow = "0 2px 5px rgba(0,0,0,0.1)";
             }}
           >
-            <FaYoutube /> Visit YouTube Channel
+            <FaGlobe /> Visit Website
           </a>
         )}
 
