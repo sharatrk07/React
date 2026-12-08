@@ -5,6 +5,9 @@ import Color from "./components/Color";
 import Counter from "./components/Counter/Counter";
 import PasswordGenerator from "./components/PasswordGenerator";
 import Converter from "./components/currencyConverter/Converter";
+import image1 from "./components/Card/images/1.jpeg";
+import image2 from "./components/Card/images/2.jpeg";
+import image3 from "./components/Card/images/3.jpeg";
 
 const App: React.FC = () => {
   const description =
@@ -24,15 +27,15 @@ const App: React.FC = () => {
           marginTop: "2rem",
         }}
       >
-        <Card title="Project One" src="src/components/Card/images/1.jpeg" />
+        <Card title="Project One" src={image1} />
         <Card
           title="Project Two"
-          src="src/components/Card/images/2.jpeg"
+          src={image2}
           description={description}
         />
         <Card
           title="Project Three"
-          src="src/components/Card/images/3.jpeg"
+          src={image3}
           description={description}
         />
       </div>
